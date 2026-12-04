@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.40.5](https://github.com/francisdb/vpxtool/compare/v0.40.4...v0.40.5) - 2026-12-04
+
+### Fixed
+
+- bump vpin to 0.42.0, part group space reference follows vpinball 10.9 ([#981](https://github.com/francisdb/vpxtool/pull/981))
+
+### Other
+
+- *(deps)* bump zip from 9.6.0 to 9.9.0 ([#978](https://github.com/francisdb/vpxtool/pull/978))
+- *(deps)* bump clap from 4.6.9 to 4.6.10 ([#979](https://github.com/francisdb/vpxtool/pull/979))
+
 ## [0.40.4](https://github.com/francisdb/vpxtool/compare/v0.40.3...v0.40.4) - 2026-11-26
 
 ### Fixed
