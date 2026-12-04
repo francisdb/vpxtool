@@ -2924,9 +2924,9 @@ dependencies = [
 
 [[package]]
 name = "vpin"
-version = "0.41.1"
+version = "0.42.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9449f558e3a6527669835d28d8be2181ac44ecca0a4ef27f00aaeae9af686b8e"
+checksum = "397f6ec1cbaec48e16fe433f9bb7edd347519dd90b44b4d99c5cc03fcb4f713a"
 dependencies = [
  "bytes",
  "cfb",
