@@ -2957,7 +2957,7 @@ dependencies = [
 
 [[package]]
 name = "vpxtool"
-version = "0.40.4"
+version = "0.40.5"
 dependencies = [
  "base64",
  "chrono",
