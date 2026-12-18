@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.40.6](https://github.com/francisdb/vpxtool/compare/v0.40.5...v0.40.6) - 2026-12-18
+
+### Other
+
+- *(deps)* bump chrono from 0.4.45 to 0.4.46 ([#987](https://github.com/francisdb/vpxtool/pull/987))
+- *(deps)* bump serde from 1.0.229 to 1.0.230 ([#988](https://github.com/francisdb/vpxtool/pull/988))
+- *(deps)* bump dialoguer from 0.12.0 to 0.12.1 ([#989](https://github.com/francisdb/vpxtool/pull/989))
+- *(deps)* bump env_logger from 0.11.12 to 0.11.13 ([#990](https://github.com/francisdb/vpxtool/pull/990))
+- *(deps)* bump rand from 0.10.4 to 0.10.5 ([#986](https://github.com/francisdb/vpxtool/pull/986))
+
 ## [0.40.5](https://github.com/francisdb/vpxtool/compare/v0.40.4...v0.40.5) - 2026-12-11
 
 ### Fixed
