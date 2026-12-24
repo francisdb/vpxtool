@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.40.7](https://github.com/francisdb/vpxtool/compare/v0.40.6...v0.40.7) - 2026-12-24
+
+### Other
+
+- *(deps)* bump zip from 9.9.0 to 9.10.0 ([#992](https://github.com/francisdb/vpxtool/pull/992))
+- *(deps)* bump vpin from 0.42.0 to 0.43.1 ([#993](https://github.com/francisdb/vpxtool/pull/993))
+- *(deps)* bump pinmame-nvram from 0.5.6 to 0.5.7 ([#994](https://github.com/francisdb/vpxtool/pull/994))
+
 ## [0.40.6](https://github.com/francisdb/vpxtool/compare/v0.40.5...v0.40.6) - 2026-12-18
 
 ### Other
