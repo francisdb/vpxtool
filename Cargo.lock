@@ -1923,9 +1923,9 @@ checksum = "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd"
 
 [[package]]
 name = "pinmame-nvram"
-version = "0.5.6"
+version = "0.5.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e555876a2dd561705dc9bfef53b5b309def4720ea4ee8bb85dc4d93dbfb02d86"
+checksum = "bb34d63df83c11c6667fbb1b4e5871157f7eca08564eb4f5c3c20ab82d7ff999"
 dependencies = [
  "brotli",
  "include_dir",
