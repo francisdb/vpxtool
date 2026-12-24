@@ -464,9 +464,9 @@ dependencies = [
 
 [[package]]
 name = "cfb"
-version = "0.16.0"
+version = "0.17.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fef29b910ef2b9dbecc60168d1568d643c633b0518af970c17e83bd5f6e2c94f"
+checksum = "e248fafff4fe4ec504973c4f6789f29f1b5d5131f2999949abba8e661275d197"
 dependencies = [
  "fnv",
  "uuid",
@@ -2924,9 +2924,9 @@ dependencies = [
 
 [[package]]
 name = "vpin"
-version = "0.42.0"
+version = "0.43.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "397f6ec1cbaec48e16fe433f9bb7edd347519dd90b44b4d99c5cc03fcb4f713a"
+checksum = "f078850038d8a28f772e05558f55ba2d2f0933e4b3783d8c280d32e8c8b5d305"
 dependencies = [
  "bytes",
  "cfb",
