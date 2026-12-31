@@ -62,7 +62,7 @@ toml_edit = "0.25"
 serde = { version = "1.0.228", features = ["derive"] }
 log = "0.4.32"
 env_logger = "0.11.10"
-figment = { version = "0.10", features = ["toml", "env"] }
+figment = { version = "0.11", features = ["toml", "env"] }
 rayon = "1.12.0"
 zip = { version = "9.0.1", default-features = false, features = ["deflate"] }
 globset = "0.4.18"
