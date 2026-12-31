@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.40.8](https://github.com/francisdb/vpxtool/compare/v0.40.7...v0.40.8) - 2026-12-31
+
+### Other
+
+- run the checks on release pull requests ([#1000](https://github.com/francisdb/vpxtool/pull/1000))
+- *(deps)* bump zip from 9.10.0 to 9.10.1 ([#997](https://github.com/francisdb/vpxtool/pull/997))
+- *(deps)* bump figment from 0.10.19 to 0.11.0 ([#996](https://github.com/francisdb/vpxtool/pull/996))
+- *(deps)* bump vpin from 0.43.1 to 0.44.0 ([#998](https://github.com/francisdb/vpxtool/pull/998))
+
 ## [0.40.7](https://github.com/francisdb/vpxtool/compare/v0.40.6...v0.40.7) - 2026-12-24
 
 ### Other
