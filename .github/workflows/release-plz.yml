@@ -53,6 +53,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           fetch-depth: 0
+          persist-credentials: false
       - name: Install Rust toolchain
         uses: dtolnay/rust-toolchain@stable
       - name: Run release-plz
@@ -60,4 +61,5 @@ jobs:
         with:
           command: release-pr
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Checks wait for approval on a pull request made with GITHUB_TOKEN.
+          GITHUB_TOKEN: ${{ secrets.VPXTOOL_RELEASE_PLZ_TOKEN || secrets.GITHUB_TOKEN }}
